@@ -1,0 +1,621 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio acadêmico de Logan Lucky: desenvolvimento web, habilidades e projetos.">
+  <meta name="theme-color" content="#0b0d12">
+  <title>Logan Lucky | Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Estilos e navegação do carrossel de projetos -->
+  <link rel="stylesheet" href="css/projetos-carrossel.css">
+  <link rel="stylesheet" href="css/modo-escuro.css">
+  <link rel="stylesheet" href="css/modo-claro.css">
+  <link rel="stylesheet" href="css/galeria.css">
+  <link rel="stylesheet" href="css/formacao-detalhes.css">
+  <script defer src="js/projetos-carrossel.js"></script>
+  <script defer src="js/formacao-carrossel.js"></script>
+  <script defer src="js/formacao-detalhes.js"></script>
+  <script defer src="js/voltar-topo.js"></script>
+  <script defer src="js/tema.js"></script>
+  <script defer src="js/skills-interactions.js"></script>
+  <script defer src="js/galeria.js"></script>
+<link rel="stylesheet" href="css/editorial.css"><script defer src="js/editorial.js"></script></head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo" aria-label="Logan Lucky, início">LOGAN<span>.</span></a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#formacao">Experiência</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Ativar modo claro" aria-pressed="false" title="Ativar modo claro"><span class="theme-icon-light" aria-hidden="true">☀</span><span class="theme-icon-dark" aria-hidden="true">☾</span><span class="theme-label">Claro</span></button></li>
+        </ul>
+      </nav>
+      <a class="btn btn-outline header-cta" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- Apresentação -->
+    <section class="hero container" aria-labelledby="titulo-principal">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> PORTFÓLIO PESSOAL</p>
+        <h1 id="titulo-principal" class="editorial-name" aria-label="Olá, eu sou Logan Lucky."><span aria-hidden="true">LOGAN</span><span aria-hidden="true">LUCKY</span></h1>
+        <p class="hero-subtitle">Estudante e entusiasta na <strong>área tecnológica</strong>, com curiosidade e interesse em aprender, criar, desenvolver, e solucionar problemas e conectar pessoas a soluções inteligentes.</p>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary">Explorar projetos <span aria-hidden="true">↗</span></a>
+          <a href="#contato" class="btn btn-outline">Entrar em contato</a>
+        </div>
+        <div class="hero-tags" aria-label="Áreas de interesse"><span>O QUE NÃO ME <STRong>MATA</STRong>, SÓ ME DEIXA MAIS <STRONg>FORTE</STRONg>!</span></div>
+      </div>
+      <aside class="editorial-book" aria-label="Projeto em destaque"><p class="editorial-label">01 / PROJETOS</p><button type="button" class="editorial-cover" aria-expanded="false"><span class="editorial-front"><small>LOGAN LUCKY / PORTFÓLIO</small><img alt="" class="editorial-book-image"><strong class="editorial-book-title"></strong></span><span class="editorial-page"><strong class="editorial-book-heading"></strong><span class="editorial-book-text"></span></span></button><div class="editorial-controls"><button type="button" data-book="-1" aria-label="Projeto anterior">←</button><a class="editorial-book-link" href="#projetos">Ver projeto ↗</a><button type="button" data-book="1" aria-label="Próximo projeto">→</button></div></aside><aside class="editorial-letter"><p class="editorial-label">02 / UMA CARTA AO AMANHÃ</p><p class="editorial-greeting">Querido amanhã,</p><p class="editorial-message" aria-hidden="true"></p><p class="editorial-static">Autenticidade, honestidade e justiça.</p><button type="button" class="editorial-pause" aria-pressed="false">Pausar animações</button></aside><div class="hero-portrait">
+        <div class="portrait-glow" aria-hidden="true"></div>
+        <img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Eu.png" alt="Foto de perfil de Logan Lucky usando blazer preto" width="520" height="520">
+        <div class="portrait-caption"><span></span></div>
+      </div>
+    </section>
+
+    <!-- Seção sobre -->
+
+    <section id="sobre" class="section about-section" aria-labelledby="titulo-sobre">
+      <div class="container about-layout">
+        <div><p class="section-kicker">SOBRE MIM</p><h2 id="titulo-sobre">Quem é <span>Logan?</span></h2></div>
+        <div class="about-copy"><p>Sou alguém que valoriza a autenticidade, a honestidade e a justiça, e acredito que somos definidos não apenas pelo que fazemos, mas pelos princípios e valores que carregamos e pelo impacto que deixamos nas pessoas.</p><p>Neste portfólio, reúno a minha evolução profissional, acadêmica e grandes projetos que refletem a minha paixão em tecnologia e em criar soluções que agregam valor.</p><p>E conhecimentos que vão desde fundamentos da bolha tecnológica até inteligência em negócios</p><a class="text-link" href="#formacao">Conheça minha trajetória <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <!-- Seção Recomendações -->
+
+    <section id="recomendacoes" class="section projects-section" aria-labelledby="titulo-recomendacoes">
+      <div class="container"><p class="section-kicker">RECOMENDAÇÕES</p><div class="section-heading"><h2 id="titulo-recomendacoes">Para você ir <span>Além</span></h2></div>
+        <!-- Carrossel de recomendações: os cartões seguem editáveis diretamente no HTML. -->
+        <div class="projects-grid projects-carousel" tabindex="0" role="region" aria-label="Carrossel de recomendações">
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Cisco%20Networking%20Academy.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">ACADEMIA</p><h3>Cisco Networking Academy</h3><p>Academia global de cursos nas áreas de redes, cibersegurança, IA e ciência de dados, programação e competências em TI.</p><a href="https://www.netacad.com/" target="_blank" rel="noopener noreferrer" class="project-link">Acessar <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Udemy.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">ACADEMIA</p><h3>Udemy</h3><p>Plataforma global que reúne milhares de cursos como programação, inteligência artificial, negócios, marketing, design e produtividade.</p><a href="https://www.udemy.com/" target="_blank" rel="noopener noreferrer" class="project-link">Acessar <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Elevo.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">ACADEMIA</p><h3>Elevo Cursos</h3><p>Plataforma brasileira de cursos livres, capacitação profissional de 6 a 400 horas, 100% online e gratuíta.</p><a href="https://elevocursos.com.br/" target="_blank" rel="noopener noreferrer" class="project-link">Acessar <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/GeminiNotebook.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">FERRAMENTA DE IA</p><h3>Gemini Notebook</h3><p>Assistente de pesquisa e anotações com inteligência artificial do Google, desenvolvido para trabalhar com diversas fontes de informação.</p><a href="https://notebook.google.com/" target="_blank" rel="noopener noreferrer" class="project-link">Acessar <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/TurboScribe.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">FERRAMENTA TRANSCRIÇÃO</p><h3>TurboScribe</h3><p>Ferramenta de transcrição automática de áudio e vídeo baseada em inteligência artificial.</p><a href="https://turboscribe.ai/pt/" target="_blank" rel="noopener noreferrer" class="project-link">Acessar <span aria-hidden="true">↗</span></a></div></article>        
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Canva.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">FERRAMENTA DESIGN GRÁFICO</p><h3>Canva</h3><p>Ferramenta gratuita de design gráfico usada para criar posts para redes sociais, cartazes, documentos, apresentações, vídeos, ...</p><a href="https://www.canva.com/" target="_blank" rel="noopener noreferrer" class="project-link">Acessar <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Figma.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">FERRAMENTA EDITOR GRÁFICO</p><h3>Figma</h3><p>Plataforma colaborativa baseada na web, utilizada para design de UI/UX, prototipagem e desenvolvimento de produtos digitais.</p><a href="https://www.figma.com/login" target="_blank" rel="noopener noreferrer" class="project-link">Acessar <span aria-hidden="true">↗</span></a></div></article>      
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Origem.png" alt="Prévia de portfólio pessoal em tema escuro com menu, apresentação e botão de projetos" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">DOCUMENTÁRIO DUBLADO</p><h3>A Origem do Universo</h3><p>Este impressionante documentário conta a incrível história do universo ao longo de bilhões de anos e sua relação direta com a vida na Terra.</p><a href="https://youtu.be/gaurzPvLHaI?si=IDeoQnqAtCHVJiTd" target="_blank" rel="noopener noreferrer" class="project-link">Assistir <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/VideoMentalidade.png" alt="Prévia de organizador de tarefas com menu lateral e colunas de atividades" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">VÍDEO MOTIVAÇÃO</p><h3>O melhor video sobre MENTALIDADE em VENDAS</h3><p>Mentalidade é a chave para o sucesso! As 4 engrenagens que podem transformar sua abordagem e levar suas habilidades a um novo patamar.</p><a href="https://youtu.be/KvkRPgjvNQo?si=-D7_IxzMMQoVJkk8" target="_blank" rel="noopener noreferrer" class="project-link">Assistir <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Celular.png" alt="Prévia de aplicativo de clima com temperatura, sol e previsão para quatro dias" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">VÍDEO EDUCATIVO</p><h3>seu celular ta DESTRUINDO sua vida (não do jeito que tu acha...)</h3><p>Foco em técnicas para cultivar presença plena e estabelecer limites físicos entre a vida real e o dispositivo.</p><a href="https://youtu.be/C2P9ScYc94A?si=M1GS99Ot9MLBrgUd" target="_blank" rel="noopener noreferrer" class="project-link">Assistir <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/PlaylistMusica.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">PLAYLIST MUSICAS</p><h3>Música Gospel</h3><p>Músicas onde expressam a fé e esperança, louvor a Deus e transmição de ensinamentos bíblicos, propósito e verdade</p><a href="https://www.youtube.com/watch?v=YL_U6blwqyk&list=PLXurPMLVEncI" target="_blank" rel="noopener noreferrer" class="project-link">Acessar Playlist <span aria-hidden="true">↗</span></a></div></article>                
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/PlaylistVideo.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">PLAYLIST VÍDEOS</p><h3>Pregação & Palavra de Deus</h3><p>Pregações, estudos bíblicos e reflexões espirituais.</p><a href="https://www.youtube.com/watch?v=zGrls7mxlCs&list=PLO7qJBDJgCjI&pp=sAgC" target="_blank" rel="noopener noreferrer" class="project-link">Acessar Playlist <span aria-hidden="true">↗</span></a></div></article>                
+        </div>
+        <div class="projects-controls" hidden>
+          <button class="btn btn-outline" type="button" data-step="-1" aria-label="Recomendação anterior">←</button>
+          <span class="projects-position" role="status"></span>
+          <button class="btn btn-outline" type="button" data-step="1" aria-label="Próxima recomendação">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção habilidades -->
+
+    <section id="habilidades" class="section" aria-labelledby="titulo-habilidades">
+      <div class="container"><p class="section-kicker">APRENDIZADO CONTÍNUO</p><div class="section-heading"><h2 id="titulo-habilidades">Minhas <span>Habilidades</span></h2></div>
+        <div class="skills-grid">
+          <article class="skill-card" tabindex="0" role="button" aria-pressed="false" aria-label="Destacar habilidade"><span class="skill-icon" aria-hidden="true"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Programacao.png" alt="" width="38" height="38" loading="lazy" decoding="async"></span><h3>Programação</h3><p>Desenvolvimento de softfares, lógica de programação e soluções tecnológicas.</p></article>
+          <article class="skill-card" tabindex="0" role="button" aria-pressed="false" aria-label="Destacar habilidade"><span class="skill-icon" aria-hidden="true"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Power%20BI.png" alt="" width="38" height="38" loading="lazy" decoding="async"></span><h3>Power BI</h3><p>Análise de dados, criação de dashboards e visualização de indicadores.</p></article>
+          <article class="skill-card" tabindex="0" role="button" aria-pressed="false" aria-label="Destacar habilidade"><span class="skill-icon" aria-hidden="true"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Pacote%20Office.png" alt="" width="38" height="38" loading="lazy" decoding="async"></span><h3>Pacote Office</h3><p>Domínio de ferramentas digitais do Google Workspace, pacote office, e de gestão de projetos e organização.</p></article>
+          <article class="skill-card" tabindex="0" role="button" aria-pressed="false" aria-label="Destacar habilidade"><span class="skill-icon" aria-hidden="true"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Design.png" alt="" width="38" height="38" loading="lazy" decoding="async"></span><h3>Design</h3><p>Criação de artes, interfaces, identidade visual e experiências digitais intuitivas.</p></article>
+          <article class="skill-card" tabindex="0" role="button" aria-pressed="false" aria-label="Destacar habilidade"><span class="skill-icon" aria-hidden="true"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/IA.png" alt="" width="38" height="38" loading="lazy" decoding="async"></span><h3>IAs</h3><p>Domínio e aplicação de ferramentas de IA, automações e otimização de processos.</p></article>
+          <article class="skill-card" tabindex="0" role="button" aria-pressed="false" aria-label="Destacar habilidade"><span class="skill-icon" aria-hidden="true"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Git%20%26%20Github.png" alt="" width="38" height="38" loading="lazy" decoding="async"></span><h3>Git & GitHub</h3><p>Versionamento de código, colaboração, gerenciamento de repositórios e projetos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instantes congelados: galeria fotográfica em formato de carrossel. -->
+    <section id="instantes-congelados" class="section memories-section" aria-labelledby="titulo-instantes">
+      <div class="container">
+        <p class="section-kicker">REGISTROS</p>
+        <div class="section-heading"><h2 id="titulo-instantes">Instantes <span>congelados.</span></h2></div>
+        <div class="memories-top">
+          <p class="memories-intro">Pequenos fragmentos de tempo congelados.</p>
+          <span id="memories-count" class="memories-counter" aria-live="polite">01 / 06</span>
+        </div>
+        <div class="memories-viewport">
+          <div id="memories-track" class="memories-track" aria-label="Fotografias e memórias" tabindex="0">
+            <!-- Fotografia 1: edite o caminho, o título e os textos diretamente aqui. -->
+            <article class="memory-card">
+              <button class="memory-open" type="button" aria-label="Ver detalhes de Imersão Tecnológica de IA e ampliar fotografia" aria-pressed="false">
+                <div class="memory-flip">
+                  <div class="memory-face memory-face--photo">
+                    <div class="memory-media">
+                  <img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Senac_Gemini.png" alt="Instante 01" loading="lazy" decoding="async">
+                  <span class="memory-placeholder-symbol" aria-hidden="true">▧</span>
+                  <span class="memory-placeholder-label">Sua fotografia 01</span>
+                </div>
+                    <span class="memory-photo-hint" aria-hidden="true">Passe o mouse para descobrir ↻</span>
+                  </div>
+                  <div class="memory-face memory-face--details">
+                    <div class="memory-body">
+                  <p class="memory-category">UM DIA DE GOOGLE GEMINI</p>
+                  <h3>Imersão Tecnológica de IA</h3>
+                  <p class="memory-description">Aprendendo mais sobre Google Gemini, engenharia de prompts e ferramentas, como Gemini Notebook e Deep Research para pesquisas avançadas, aprimorando nossos estudos.</p>
+                </div>
+                    <span class="memory-detail-hint" aria-hidden="true">Clique para ampliar ↗</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+            
+            <!-- Fotografia 2: edite o caminho, o título e os textos diretamente aqui. -->
+            <article class="memory-card">
+              <button class="memory-open" type="button" aria-label="Ver detalhes de O Grand Finale da Imersão e ampliar fotografia" aria-pressed="false">
+                <div class="memory-flip">
+                  <div class="memory-face memory-face--photo">
+                    <div class="memory-media">
+                  <img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/EntregaCertificados.jpg" alt="Instante 01" loading="lazy" decoding="async">
+                  <span class="memory-placeholder-symbol" aria-hidden="true">▧</span>
+                  <span class="memory-placeholder-label">Sua fotografia 01</span>
+                </div>
+                    <span class="memory-photo-hint" aria-hidden="true">Passe o mouse para descobrir ↻</span>
+                  </div>
+                  <div class="memory-face memory-face--details">
+                    <div class="memory-body">
+                  <p class="memory-category">Senac II Dev Week 2026</p>
+                  <h3>O Grand Finale da Imersão</h3>
+                  <p class="memory-description">Quatro conquistas, uma semana intensa, um marco final. Celebro não apenas os certificados, mas o aprendizado de cada dia de imersão.</p>
+                </div>
+                    <span class="memory-detail-hint" aria-hidden="true">Clique para ampliar ↗</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <!-- Fotografia 3: edite o caminho, o título e os textos diretamente aqui. -->
+            <article class="memory-card">
+              <button class="memory-open" type="button" aria-label="Ver detalhes de Parte da jornada é o fim de uma caminhada e ampliar fotografia" aria-pressed="false">
+                <div class="memory-flip">
+                  <div class="memory-face memory-face--photo">
+                    <div class="memory-media">
+                  <img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/TI.jpg" alt="Instante 02" loading="lazy" decoding="async">
+                  <span class="memory-placeholder-symbol" aria-hidden="true">▧</span>
+                  <span class="memory-placeholder-label">Sua fotografia 02</span>
+                </div>
+                    <span class="memory-photo-hint" aria-hidden="true">Passe o mouse para descobrir ↻</span>
+                  </div>
+                  <div class="memory-face memory-face--details">
+                    <div class="memory-body">
+                  <p class="memory-category">Formatura em TI</p>
+                  <h3>Parte da jornada é o fim de uma caminhada</h3>
+                  <p class="memory-description">A jornada real na área de TI começa agora, com a base sólida que construí, um universo de possibilidades se abre diante de mim.</p>
+                </div>
+                    <span class="memory-detail-hint" aria-hidden="true">Clique para ampliar ↗</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <!-- Fotografia 4: edite o caminho, o título e os textos diretamente aqui. -->
+            <article class="memory-card">
+              <button class="memory-open" type="button" aria-label="Ver detalhes de Minha primeira Qualificação e ampliar fotografia" aria-pressed="false">
+                <div class="memory-flip">
+                  <div class="memory-face memory-face--photo">
+                    <div class="memory-media">
+                  <img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/TST.jpg" alt="Instante 03" loading="lazy" decoding="async">
+                  <span class="memory-placeholder-symbol" aria-hidden="true">▧</span>
+                  <span class="memory-placeholder-label">Sua fotografia 03</span>
+                </div>
+                    <span class="memory-photo-hint" aria-hidden="true">Passe o mouse para descobrir ↻</span>
+                  </div>
+                  <div class="memory-face memory-face--details">
+                    <div class="memory-body">
+                  <p class="memory-category">Formatura em TST</p>
+                  <h3>Minha primeira Qualificação</h3>
+                  <p class="memory-description">Com o diploma e o capacete em mãos, assumo um compromisso: garantir a segurança e o bem-estar. Mais do que uma certificação, é um propósito.</p>
+                </div>
+                    <span class="memory-detail-hint" aria-hidden="true">Clique para ampliar ↗</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <!-- Fotografia 5: edite o caminho, o título e os textos diretamente aqui. -->
+            <article class="memory-card">
+              <button class="memory-open" type="button" aria-label="Ver detalhes de Reconhecimento e ampliar fotografia" aria-pressed="false">
+                <div class="memory-flip">
+                  <div class="memory-face memory-face--photo">
+                    <div class="memory-media">
+                  <img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/DiaGar%C3%A7on.jpg" alt="Instante 04" loading="lazy" decoding="async">
+                  <span class="memory-placeholder-symbol" aria-hidden="true">▧</span>
+                  <span class="memory-placeholder-label">Sua fotografia 04</span>
+                </div>
+                    <span class="memory-photo-hint" aria-hidden="true">Passe o mouse para descobrir ↻</span>
+                  </div>
+                  <div class="memory-face memory-face--details">
+                    <div class="memory-body">
+                  <p class="memory-category">Dia do Garçon</p>
+                  <h3>Reconhecimento</h3>
+                  <p class="memory-description">Na Câmara Municipal, recebo uma homenagem especial diretamente das mãos do vereador Cleiton Xavier. Um tributo ao meu esforço e dedicação.</p>
+                </div>
+                    <span class="memory-detail-hint" aria-hidden="true">Clique para ampliar ↗</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <!-- Fotografia 6: edite o caminho, o título e os textos diretamente aqui. -->
+            <article class="memory-card">
+              <button class="memory-open" type="button" aria-label="Ver detalhes de O Som da Vitória! e ampliar fotografia" aria-pressed="false">
+                <div class="memory-flip">
+                  <div class="memory-face memory-face--photo">
+                    <div class="memory-media">
+                  <img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/PrimeiraVenda.png" alt="Instante 05" loading="lazy" decoding="async">
+                  <span class="memory-placeholder-symbol" aria-hidden="true">▧</span>
+                  <span class="memory-placeholder-label">Sua fotografia 05</span>
+                </div>
+                    <span class="memory-photo-hint" aria-hidden="true">Passe o mouse para descobrir ↻</span>
+                  </div>
+                  <div class="memory-face memory-face--details">
+                    <div class="memory-body">
+                  <p class="memory-category">Primeira venda</p>
+                  <h3>O Som da Vitória!</h3>
+                  <p class="memory-description">Aquele som que marca o início de uma nova era. O primeiro 'kaching!' da minha primeira venda, celebrado com a energia de quem sabe que é só o começo.</p>
+                </div>
+                    <span class="memory-detail-hint" aria-hidden="true">Clique para ampliar ↗</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+          </div>
+        </div>
+        <div class="memories-controls">
+          <div id="memories-dots" class="memories-dots" aria-label="Navegar entre os registros"></div>
+          <div class="memories-buttons">
+            <button type="button" id="memories-prev" class="memories-button" aria-label="Fotografia anterior">‹</button>
+            <button type="button" id="memories-next" class="memories-button" aria-label="Próxima fotografia">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <dialog id="memory-modal" class="memory-modal" aria-labelledby="memory-modal-title">
+      <button type="button" class="memory-modal-close" aria-label="Fechar fotografia ampliada">×</button>
+      <div class="memory-modal-inner">
+        <div class="memory-media memory-modal-media"></div>
+        <div class="memory-modal-text">
+          <p class="memory-category memory-modal-category"></p>
+          <h3 id="memory-modal-title" class="memory-modal-title"></h3>
+          <p class="memory-modal-description"></p>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Seção projetos -->
+
+    <section id="projetos" class="section projects-section" aria-labelledby="titulo-projetos">
+      <div class="container"><p class="section-kicker">DESTAQUES</p><div class="section-heading"><h2 id="titulo-projetos">Projetos & <span>Soluções</span></h2></div>
+        <!-- Grid organiza os quatro projetos em duas colunas. -->
+        <div class="projects-grid projects-carousel" tabindex="0" role="region" aria-label="Carrossel de projetos">
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Portifolio_pessoal.png" alt="Prévia de portfólio pessoal em tema escuro com menu, apresentação e botão de projetos" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">SITE INDIVÍDUAL</p><h3>Portfólio pessoal</h3><p>Repositório GitHub do site de apresentação profissional e acadêmica.</p><a href="https://github.com/LoganLucky0601/Portifolio_pessoal" target="_blank" rel="noopener noreferrer" class="project-link">Ver repositório <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Aetheria.png" alt="Prévia de organizador de tarefas com menu lateral e colunas de atividades" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">JOGO EM DESENVOLVIMENTO</p><h3>Aetheria</h3><p>Jogo inspirado em Agar.io, estruturado em HTML, CSS e JavaScript.</p><a href="https://loganlucky0601.github.io/Jogo-Aetheria/index.html" target="_blank" rel="noopener noreferrer" class="project-link">Jogar <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/LuckyFit.png" alt="Prévia de aplicativo de clima com temperatura, sol e previsão para quatro dias" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">PLATAFORMA FITNESS</p><h3>LuckyFit</h3><p>Plataforma Fitness inteligente que conecta musculação e tecnologia, te colocando em outro patamar.</p><a href="#projetos" class="project-link">Em desenvolvimento <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/AcademicAdventure.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">PROJETO JOGO</p><h3>Academic Adventure</h3><p>Projeto final de conclusão do curso de técnico informática.</p><a href="https://loganlucky0601.github.io/AcademicAdventure_mobile/" target="_blank" rel="noopener noreferrer" class="project-link">Jogar <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/GameVerse.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">PROJETO SITE</p><h3>Game Verse</h3><p>Projeto final de conclusão do curso de técnico informática.</p><a href="https://loganlucky0601.github.io/GameVerse_Web/index.html" target="_blank" rel="noopener noreferrer" class="project-link">Ver site <span aria-hidden="true">↗</span></a></div></article>        
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Pleroma.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">PLATAFORMA CRISTÃ</p><h3>Pléroma</h3><p>Plataforma que une tecnologia e palavra de Deus para te levar a um outro patamar espiritual, mental e pessoal.</p><a href="#projetos" target="_blank" rel="noopener noreferrer" class="project-link">Em desenvolvimento <span aria-hidden="true">↗</span></a></div></article>                
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/ReConecta.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">PROJETO SITE</p><h3>ReConecta</h3><p>Plataforma que conecta pessoas para doar, trocar e reaproveitar eletrônicos e peças, incentivando o consumo consciente e a redução do lixo eletrônico.</p><a href="https://LoganLucky0601.github.io/ReConecta/index.html" target="_blank" rel="noopener noreferrer" class="project-link">Em desenvolvimento <span aria-hidden="true">↗</span></a></div></article>                
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/MediCare.png" alt="Prévia de catálogo digital com quatro cards de produtos em uma grade" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">PROJETO SISTEMA</p><h3>MediCare</h3><p>Projeto desenvolvimento sistema web de agendamento médico, com regras de negócio, modelagem UML e protótipo</p><a href="https://loganlucky0601.github.io/MediCare/MediCare_v2/index.html" target="_blank" rel="noopener noreferrer" class="project-link">Em desenvolvimento <span aria-hidden="true">↗</span></a></div></article>                
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/YouTubePremium.png" alt="Prévia de ebook sobre proteção do CPF" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">EBOOK GRATUITO</p><h3>YouTube sem anúncios, com a tela bloqueada e 100% grátis?</h3><p>Guia completo para ensinar a utilizar recursos semelhantes aos do YouTube Premium com o navegador Brave, sem assinatura Premium.</p><a href="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/materiais/Guia_YouTube_Brave_Logan.pdf.pdf" download="Guia_YouTube_Brave_Logan.pdf" class="project-link">Baixar <span aria-hidden="true">↗</span></a></div></article>    
+          <article class="project-card"><img src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/CPF.png" alt="Prévia de ebook sobre proteção do CPF" width="960" height="600" loading="lazy"><div class="project-body"><p class="project-category">EBOOK GRATUITO</p><h3>Como proteger seu CPF.</h3><p>Guia completo para ensinar a proteger seu CPF e evitar fraudes.</p><a href="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/materiais/Proteja_seu_CPF_do_Zero_Guia_BC_PROTEGE_Mais.pdf" download="Proteja_seu_CPF_Guia_BC_PROTEGE_Mais.pdf" class="project-link">Baixar <span aria-hidden="true">↗</span></a></div></article>                            
+        </div>
+        <div class="projects-controls" hidden>
+          <button class="btn btn-outline" type="button" data-step="-1" aria-label="Projeto anterior">←</button>
+          <span class="projects-position" role="status"></span>
+          <button class="btn btn-outline" type="button" data-step="1" aria-label="Próximo projeto">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formação e experiências: dois carrosséis separados -->
+    <section id="formacao" class="section journey-section" aria-labelledby="titulo-formacao">
+      <div class="container">
+        <p class="section-kicker">JORNADA</p>
+        <div class="section-heading">
+          <h2 id="titulo-formacao">Profissional & <span>Acadêmica</span></h2>
+        </div>
+
+        <div class="journey-group">
+          <h3 id="titulo-formacao-academica">Formação acadêmica</h3>
+          <div class="journey-carousel" tabindex="0" role="region" aria-labelledby="titulo-formacao-academica">
+            <article class="journey-card">
+              <span class="journey-label">SENAC MINAS</span>
+              <h4>ADS | Análise e Desenvolvimento de Sistemas</h4>
+              <p>Graduação voltada para programação, desenvolvimento interfaces web, organização de projetos, redes, IA e inovação.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: ADS | Análise e Desenvolvimento de Sistemas">Visualizar <span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="" alt="Selo de ADS | Análise e Desenvolvimento de Sistemas" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="" alt="Certificado, fotografia ou documento de ADS | Análise e Desenvolvimento de Sistemas">
+                <div class="journey-detail-extra">
+                  <p><STRONG>2026 - EM ANDAMENTO</STRONG></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">SENAC MINAS</span>
+              <h4>Técnico em Informática</h4>
+              <p>Abrangência completa em hardware, redes locais, bancos de dados, algoritmos e desenvolvimento de aplicações para desktop e web..</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Técnico em Informática">Visualizar <span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="" alt="Selo de Técnico em Informática" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Certificado/Certificado-Tecnico-informatica.png" alt="Certificado, fotografia ou documento de Técnico em Informática">
+                <div class="journey-detail-extra">
+                  <p><STRONg>2023 - 2025</STRONg></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">SENAC MINAS</span>
+              <h4>Fundamentos do Python I</h4>
+              <p>Conquistei a primeira certificação global em conhecimentos Python na academia Cisco Networking Academy.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Fundamentos do Python I">Visualizar <span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Certificado/Emblema/Emblema-Fundamentos-Python-I.png" alt="Selo de Fundamentos do Python I" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Certificado/Fundamentos-Python-I.png" alt="Certificado de Fundamentos do Python I">
+                <div class="journey-detail-extra">
+                  <p><STRONg>2026</STRONg></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">SENAC MINAS</span>
+              <h4>CCNA: Introdução às Redes</h4>
+              <p>Conquistei a primeira certificação global em conhecimentos Redes na academia Cisco Networking Academy.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: CCNA: Introdução às Redes">Visualizar <span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Certificado/Emblema/Emblema-CCNA-Introducao-as-Redes.png" alt="Selo de CCNA: Introdução às Redes" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+
+                <img class="journey-detail-image" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Certificado/CCNA-Introducao-as-Redes.png" alt="Certificado CCNA: Introdução às Redes">
+
+                <div class="journey-detail-extra">
+                  <p><STRong>2026</STRong></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">SENAC MINAS</span>
+              <h4>Sensibilização para a Segurança Digital</h4>
+              <p>Conquistei a primeira certificação global em conhecimentos segurança digital na academia Cisco Networking Academy.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Sensibilização para a Segurança Digital">Visualizar <span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Certificado/Emblema/Emblema-Sensibilizacao-Seguran%C3%A7a-Digital.png" alt="Selo da Cisco Networking Academy" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Certificado/Sensibilizacao-Seguran%C3%A7a-Digital.png" alt="Certificado, fotografia ou documento de Sensibilização para a Segurança Digital">
+                <div class="journey-detail-extra">
+                  <p><STRong>2026</STRong></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">SENAC MINAS</span>
+              <h4>Técnico Segurança no trabalho</h4>
+              <p>Foco na gestão de políticas de saúde e segurança, avaliação e controlo de riscos ocupacionais, investigação de acidentes, primeiros socorros, planos de emergência e ações educativas no ambiente laboral.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Técnico Segurança no trabalho">Visualizar <span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/logotipo-seguranca-do-trabalho.png" alt="Selo de Técnico Segurança no trabalho" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Certificado/Certificado-tecnico-seguran%C3%A7a-trabalho.png" alt="Certificado, fotografia ou documento de Técnico Segurança no trabalho">
+                <div class="journey-detail-extra">
+                  <p><STRong>2022 - 2023</STRong></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">SENAC MINAS</span>
+              <h4>Excel básico à Intermediário</h4>
+              <p>Domínio de análise de dados, otimização de fluxos e estruturação de informações para suporte à decisão</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Excel básico à Intermediário">Visualizar <span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Microsoft_Office_Excel.png" alt="Selo de Excel básico à Intermediário" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Certificado/Certificado-MS-Excel.png" alt="Certificado, fotografia ou documento de Excel básico à Intermediário">
+                <div class="journey-detail-extra">
+                  <p><STRong>2025</STRong></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">SENAC MINAS</span>
+              <h4>Academic Adventure</h4>
+              <p>Eu juntamente de minha turma TI, desenvolvemos um jogo em python, inspirado em Pokemon, mas que se passa no próprio SenacMinas.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Academic Adventure">Experiência acadêmica<span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="" alt="Selo de Academic Adventure" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/AcademicAdventure.png" alt="Certificado, fotografia ou documento de Academic Adventure">
+                <div class="journey-detail-extra">
+                  <p><strong>2024 - 2025</strong></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">APRENDIZADO CONTÍNUO</span>
+              <h4>Desenvolvimento Full-Stack & Ferramentas Modernas</h4>
+              <p>Aprofundamento contínuo em Python, automação de processos, controlo de versão com Git e estruturação de ambientes de desenvolvimento eficientes no VS Code.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Desenvolvimento Full-Stack &amp; Ferramentas Modernas">Conhecimentos <span aria-hidden="true"></span></button>
+                <img class="journey-card-badge" src="" alt="Selo de Desenvolvimento Full-Stack &amp; Ferramentas Modernas" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="" alt="Certificado, fotografia ou documento de Desenvolvimento Full-Stack &amp;amp; Ferramentas Modernas">
+                <div class="journey-detail-extra">
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">APRENDIZADO CONTÍNUO</span>
+              <h4>Análise de Dados & Excel</h4>
+              <p>Elaboração e estruturação de planilhas eletrônicas e relatórios gráficos básicos para otimização de fluxos analíticos.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Análise de Dados &amp; Excel">Conhecimentos <span aria-hidden="true"></span></button>
+                <img class="journey-card-badge" src="" alt="Selo de Análise de Dados &amp; Excel" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="" alt="Certificado, fotografia ou documento de Análise de Dados &amp;amp; Excel">
+                <div class="journey-detail-extra">
+                </div>
+              </template>
+            </article>
+          </div>
+          <div class="journey-controls" hidden>
+            <button type="button" class="btn btn-outline" data-step="-1" aria-label="Voltar em Formação acadêmica">←</button>
+            <span class="journey-position" role="status"></span>
+            <button type="button" class="btn btn-outline" data-step="1" aria-label="Avançar em Formação acadêmica">→</button>
+          </div>
+        </div>
+
+        <div class="journey-group">
+          <h3 id="titulo-experiencia-profissional">Experiência profissional</h3>
+          <div class="journey-carousel" tabindex="0" role="region" aria-labelledby="titulo-experiencia-profissional">
+            <article class="journey-card">
+              <span class="journey-label">RULLUS BUFFET</span>
+              <h4>Assistente Administrativo</h4>
+              <p>Atuação como Suporte de TI, garçom de Menu Degustação, assistente relator e, de gestão e planejamento de escalas eventos.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Assistente Administrativo">Visualizar <span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Rullus.png" alt="Selo de Assistente Administrativo" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Rullus.png" alt="Certificado, fotografia ou documento de Assistente Administrativo">
+                <div class="journey-detail-extra">
+                  <p><strong>Novembro 2026 - Atualmente</strong></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">GRUPO VALOR</span>
+              <h4>Consultor de negócios</h4>
+              <p>Atendimento consultivo, planejamentos personalizados e soluções financeiras conforme as necessidades dos clientes.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Consultor de negócios">Visualizar <span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/GrupoValor.png" alt="Selo de Consultor de negócios" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/GrupoValor.png" alt="Certificado, fotografia ou documento de Consultor de negócios">
+                <div class="journey-detail-extra">
+                  <p><strong>Fevereiro 2026 - Outubro 2026</strong></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">GRUPO VALOR</span>
+              <h4>Assistente de desenvolvimento de parcerias</h4>
+              <p>Captação e desenvolvimento de novas parcerias estratégicas, contribuindo para o crescimento e expansão da empresa.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Assistente de desenvolvimento de parcerias">Visualizar <span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/GrupoValor.png" alt="Selo de Assistente de desenvolvimento de parcerias" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/Assistente-parcerias.png" alt="Certificado, fotografia ou documento de Assistente de desenvolvimento de parcerias">
+                <div class="journey-detail-extra">
+                  <p><strong>Fevereiro 2026 - Outubro 2026</strong></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">GRUPO VALOR</span>
+              <h4>SDR | Pré-vendas</h4>
+              <p>Prospecão, qualificação B2B, identificação de oportunidades, agendamento de reuniões para operações de crédito estruturado.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: SDR | Pré-vendas">Visualizar<span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/GrupoValor.png" alt="Selo de SDR | Pré-vendas" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="https://raw.githubusercontent.com/LoganLucky0601/Portifolio_pessoal/bb1404db3cf6484508bb3be7e73b33314689b167/img/SDR.png" alt="Certificado, fotografia ou documento de SDR | Pré-vendas">
+                <div class="journey-detail-extra">
+                  <p><strong>Fevereiro 2026 - Outubro 2026</strong></p>
+                </div>
+              </template>
+            </article>
+            <article class="journey-card">
+              <span class="journey-label">BUFFETS E PARTICULAR</span>
+              <h4>Garçon Profissional</h4>
+              <p>Atendimento completo e personalizado em eventos sociais, corporativos e confraternizações, incluindo a montagem e organização de ambientes.</p>
+              <div class="journey-card-footer">
+                <button class="journey-note journey-open" type="button" aria-haspopup="dialog" aria-label="Ver detalhes: Garçon Profissional">Visualizar <span aria-hidden="true">↗</span></button>
+                <img class="journey-card-badge" src="" alt="Selo de Garçon Profissional" loading="lazy">
+              </div>
+              <!-- JANELA DE DETALHES: informações e imagem próprias deste cartão. -->
+              <template class="journey-details">
+                <img class="journey-detail-image" src="" alt="Certificado, fotografia ou documento de Garçon Profissional">
+                <div class="journey-detail-extra">
+                  <p><strong>2020 - ATUALMENTE</strong></p>
+                </div>
+              </template>
+            </article>
+          </div>
+          <div class="journey-controls" hidden>
+            <button type="button" class="btn btn-outline" data-step="-1" aria-label="Voltar em Experiência profissional">←</button>
+            <span class="journey-position" role="status"></span>
+            <button type="button" class="btn btn-outline" data-step="1" aria-label="Avançar em Experiência profissional">→</button>
+          </div>
+        </div>
+      </div>
+
+    <!-- JANELA COMPARTILHADA: o conteúdo de cada cartão é editado acima, dentro do seu template. -->
+    <dialog id="journey-modal" class="journey-modal" aria-labelledby="journey-modal-title">
+      <button class="journey-modal-close" type="button" aria-label="Fechar detalhes">×</button>
+      <div class="journey-modal-inner">
+        <div class="journey-modal-media" aria-label="Imagem da formação ou experiência">
+          <img class="journey-modal-image" alt="" hidden>
+          <div class="journey-modal-placeholder">
+            <span aria-hidden="true">▧</span>
+          </div>
+        </div>
+        <div class="journey-modal-text">
+          <span class="journey-modal-category journey-label"></span>
+          <h3 id="journey-modal-title"></h3>
+          <p class="journey-modal-summary"></p>
+          <div class="journey-modal-extra"></div>
+        </div>
+      </div>
+    </dialog>
+
+    </section>
+
+    <!-- Seção contato -->
+
+    <section id="contato" class="section contact-section" aria-labelledby="titulo-contato">
+      <div class="container contact-content"><p class="section-kicker">CONTATO</p><h2 id="titulo-contato">Faça <span>Contato!</span></h2><p>Investir em conhecimento é investir em você mesmo!</p>
+        <div class="contact-links"><a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=loganlucky0629%40gmail.com" target="_blank" rel="noopener noreferrer">Enviar e-mail <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="https://github.com/LoganLucky0601" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="https://wa.me/5531983378428?text=Oii%20Logan!%20tudo%20bem%3F%20Vim%20at%C3%A9%20voc%C3%AA%20atrav%C3%A9s%20do%20Portf%C3%B3lio." target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="https://www.instagram.com/logan_lucky_oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram — substitua pelo link do seu perfil">Instagram <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><p>© 2026 Logan Lucky. Todos os direitos reservados.</p><nav aria-label="Links rápidos do rodapé"><a href="#inicio">Início</a></nav></div></footer>
+</body>
+</html>

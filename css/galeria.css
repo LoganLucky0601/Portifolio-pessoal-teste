@@ -1,0 +1,287 @@
+/* Instantes congelados — galeria responsiva e independente dos demais carrosséis. */
+.memories-section {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 88% 8%, var(--cor-galeria-38), var(--cor-geral-05) 36%), var(--bg);
+}
+.memories-section .section-heading { margin-bottom: 28px; }
+.memories-intro { color: var(--muted); max-width: 650px; line-height: 1.7; }
+.memories-top { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:20px; }
+.memories-counter { color:var(--muted); font-size:.85rem; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.memories-viewport { overflow:hidden; padding: 12px 3px 24px; }
+.memories-track {
+  display:flex; gap:22px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth;
+  scrollbar-width:none; padding:4px 0 14px; overscroll-behavior-x:contain;
+}
+.memories-track::-webkit-scrollbar { display:none; }
+.memory-card {
+  flex: 0 0 calc((100% - 44px) / 3); min-width:0; scroll-snap-align:start;
+  border:1px solid var(--border); border-radius:18px; overflow:hidden;
+  background:var(--surface); color:var(--text); transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease;
+}
+.memory-card:hover, .memory-card:focus-within { transform:translateY(-4px); border-color:var(--accent); box-shadow:0 0 22px var(--cor-galeria-39); }
+.memory-open { display:block; width:100%; padding:0; background:var(--cor-geral-05); border:0; color:inherit; text-align:left; cursor:pointer; font:inherit; }
+.memory-open:focus-visible, .memories-button:focus-visible, .memory-modal-close:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.memory-media {
+  position:relative; aspect-ratio:4/5; display:flex; flex-direction:column;
+  align-items:center; justify-content:center; gap:12px; overflow:hidden;
+  background:linear-gradient(140deg,var(--cor-galeria-40),var(--cor-galeria-41) 55%,var(--cor-galeria-42)); color:var(--cor-geral-20);
+}
+.memory-media::after { content:"";position:absolute;inset:0;pointer-events:none; background:linear-gradient(0deg,var(--cor-galeria-43),var(--cor-geral-05) 35%); }
+.memory-media img { width:100%;height:100%;object-fit:cover;display:block; }
+.memory-media.has-image > .memory-placeholder-symbol, .memory-media.has-image > .memory-placeholder-label { display:none; }
+.memory-media.has-image { display:block; }
+.memory-media.has-image img { position:absolute;inset:0; }
+
+.memory-placeholder-symbol { width:64px;height:64px;display:grid;place-items:center;border-radius:19px;border:1px solid var(--cor-galeria-44);font-size:2rem;background:var(--cor-galeria-45); }
+.memory-placeholder-label { font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cor-galeria-46); }
+.memory-body { padding:21px 20px 24px; }
+.memory-category { color:var(--accent);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px; }
+.memory-body h3 { font-size:1.09rem;line-height:1.4;margin:0 0 9px; }
+.memory-description { color:var(--muted);font-size:.84rem;line-height:1.65;margin:0; }
+.memories-controls { display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:6px; }
+.memories-dots { display:flex;gap:7px;flex-wrap:wrap; }
+.memories-dot { width:10px;height:10px;border-radius:50%;border:0;background:var(--border);padding:0;cursor:pointer; }
+.memories-dot[aria-current="true"] { width:26px;border-radius:12px;background:var(--accent); }
+.memories-buttons { display:flex;gap:10px; }
+.memories-button, .memory-modal-close {
+  display:grid;place-items:center;width:42px;height:42px;border-radius:12px;
+  border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit;font-size:1.3rem;cursor:pointer;
+  transition:border-color .2s,background .2s;
+}
+.memories-button:hover, .memory-modal-close:hover { border-color:var(--accent); background:var(--surface-2); }
+.memories-button:disabled { opacity:.35;cursor:default; }
+.memory-modal { border:0;padding:0;max-width:min(920px,calc(100vw - 32px));max-height:calc(100vh - 32px);width:100%;border-radius:18px;overflow:auto;background:var(--surface);color:var(--text);box-shadow:0 25px 90px var(--cor-galeria-47); }
+.memory-modal::backdrop { background:var(--cor-galeria-48);backdrop-filter:blur(7px); }
+.memory-modal-inner { display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); }
+.memory-modal .memory-media { aspect-ratio:4/5;min-height:360px; }
+.memory-modal-text { padding:58px 30px 34px;align-self:center; }
+.memory-modal-text h3 { font-size:clamp(1.45rem,2.8vw,2rem);margin:10px 0 14px; }
+.memory-modal-text p:not(.memory-category) {color:var(--muted);line-height:1.7;}
+.memory-modal-close { position:fixed;top:max(24px,calc((100vh - min(100vh - 32px, 700px))/2 + 10px));right:max(24px,calc((100vw - min(920px,100vw - 32px))/2 + 10px));z-index:3; }
+html[data-theme="light"] .memories-section { background:radial-gradient(circle at 88% 8%,var(--cor-clara-01),var(--cor-clara-02) 35%),var(--bg); }
+@media(max-width:980px) { .memory-card {flex-basis:calc((100% - 22px)/2);} }
+@media(max-width:680px) {
+  .memory-card {flex-basis:85%;}
+  .memories-top {align-items:flex-start;}
+  .memory-modal-inner {grid-template-columns:1fr;}
+  .memory-modal .memory-media {aspect-ratio:16/11;min-height:210px;}
+  .memory-modal-text {padding:26px 22px 30px;}
+  .memory-modal-close {top:20px;right:20px;}
+}
+@media(prefers-reduced-motion:reduce) { .memories-track{scroll-behavior:auto;} .memory-card{transition:none;} }
+
+
+/* Visualização ampliada: mostra a fotografia inteira, sem crop, em qualquer tela. */
+.memory-modal {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  box-sizing: border-box;
+  width: min(960px, calc(100vw - 28px));
+  max-width: calc(100vw - 28px);
+  max-height: min(94vh, 94dvh);
+  overflow-x: hidden;
+  overflow-y: auto;
+  border-radius: 18px;
+}
+.memory-modal-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  min-width: 0;
+}
+/* O card continua com object-fit: cover; somente a ampliação usa contain. */
+.memory-modal .memory-media {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 0;
+  height: auto;
+  max-height: min(68vh, 68dvh);
+  aspect-ratio: auto;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--cor-galeria-49);
+}
+.memory-modal .memory-media::after { display: none; }
+.memory-modal .memory-media.has-image { display: flex; }
+/* Corrige position:absolute herdado dos cartões do carrossel. */
+.memory-modal .memory-media img,
+.memory-modal .memory-media.has-image img {
+  position: static;
+  inset: auto;
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(min(68vh, 68dvh) - 24px);
+  object-fit: contain;
+  object-position: center center;
+  flex: 0 1 auto;
+}
+.memory-modal-text {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 24px 30px 30px;
+  align-self: stretch;
+  text-align: center;
+}
+.memory-modal-text h3 { margin: 8px 0 12px; }
+.memory-modal-close {
+  position: sticky;
+  top: 12px;
+  right: auto;
+  margin: 12px 12px -54px auto;
+  z-index: 5;
+  background: var(--surface);
+  box-shadow: 0 3px 16px var(--cor-galeria-50);
+}
+@media (max-width: 680px) {
+  .memory-modal {
+    width: calc(100vw - 16px);
+    max-width: calc(100vw - 16px);
+    max-height: min(96vh, 96dvh);
+    border-radius: 14px;
+  }
+  .memory-modal .memory-media {
+    max-height: min(70vh, 70dvh);
+    padding: 8px;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+  .memory-modal .memory-media img,
+  .memory-modal .memory-media.has-image img {
+    max-height: calc(min(70vh, 70dvh) - 16px);
+  }
+  .memory-modal-text { padding: 18px 18px 26px; }
+  .memory-modal-close { top: 8px; right: auto; margin: 8px 8px -50px auto; }
+}
+
+/* Cartões 3D de Instantes congelados: fotografia na frente, história no verso. */
+.memories-section .memory-card {
+  perspective: 1100px;
+  isolation: isolate;
+}
+.memories-section .memory-open {
+  display: block;
+  aspect-ratio: 4 / 5;
+  height: auto;
+  overflow: hidden;
+  border-radius: inherit;
+}
+.memories-section .memory-flip {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 650ms cubic-bezier(.22,.68,.2,1);
+}
+.memories-section .memory-face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 17px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.memories-section .memory-face--photo {
+  background: var(--surface);
+}
+.memories-section .memory-face--photo .memory-media {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+}
+.memories-section .memory-photo-hint {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 2;
+  padding: 8px 12px;
+  border-radius: 999px;
+  color: #fff;
+  background: rgba(0,0,0,.62);
+  font-size: .74rem;
+  font-weight: 600;
+  pointer-events: none;
+}
+.memories-section .memory-face--details {
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--surface);
+}
+.memories-section .memory-face--details::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 65%;
+  height: 170%;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  transform: translate(-50%,-50%) rotate(0deg);
+  animation: memory-border-spin 7s linear infinite;
+  opacity: .55;
+  pointer-events: none;
+}
+.memories-section .memory-body {
+  position: absolute;
+  inset: 2px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: clamp(16px,2vw,24px);
+  border-radius: 15px;
+  background: var(--surface);
+  overflow: auto;
+}
+.memories-section .memory-body h3 {
+  font-size: clamp(.99rem,1.35vw,1.2rem);
+  overflow-wrap: anywhere;
+}
+.memories-section .memory-description {
+  font-size: clamp(.77rem,1vw,.87rem);
+}
+.memories-section .memory-detail-hint {
+  position: absolute;
+  z-index: 2;
+  bottom: 10px;
+  right: 12px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  color: var(--accent);
+  background: var(--surface);
+  font-size: .72rem;
+  font-weight: 600;
+  pointer-events: none;
+}
+@keyframes memory-border-spin {
+  from { transform: translate(-50%,-50%) rotate(0deg); }
+  to { transform: translate(-50%,-50%) rotate(360deg); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .memories-section .memory-card:hover .memory-flip {
+    transform: rotateY(180deg);
+  }
+}
+.memories-section .memory-card.is-flipped .memory-flip,
+.memories-section .memory-open:focus-visible .memory-flip {
+  transform: rotateY(180deg);
+}
+@media (hover: none), (pointer: coarse) {
+  .memories-section .memory-photo-hint { font-size: 0; }
+  .memories-section .memory-photo-hint::after { content: "Toque para descobrir ↻"; font-size: .74rem; }
+  .memories-section .memory-detail-hint { font-size: 0; }
+  .memories-section .memory-detail-hint::after { content: "Toque para ampliar ↗"; font-size: .72rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .memories-section .memory-flip { transition: none; }
+  .memories-section .memory-face--details::before { animation: none; }
+}
